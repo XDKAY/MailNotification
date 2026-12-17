@@ -18,7 +18,7 @@ class BotSettings(BaseModel):
 
     @property
     def url(self) -> str:
-        return f"https://api.telegram.org/bot{self.token.get_secret_value()}"
+        return f"https://api.telegram.org/bot{self.token.get_secret_value()}/sendMessage"
 
 
 class Settings(BaseSettings):
